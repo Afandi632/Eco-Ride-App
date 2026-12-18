@@ -1,0 +1,9 @@
+# Hub ID: positive = dock, negative = street near hub, 0 = no recorded hub. Time = Unix seconds.
+# Type        Vehicle_ID  Model                   Battery_%  Status       Hub_ID  Last_charge_time  
+  Scooter     1           Xiaomi-Pro              100        CHARGING     1       1797763267        
+  Scooter     2           Ninebot-Max             100        CHARGING     1       1797763267        
+  Car         3           Nissan-Leaf             80         IN-USE       0       0                 
+  LuxuryCar   4           Tesla-S                 100        CHARGING     1       1797503744        
+  Scooter     5           City-Go                 100        CHARGING     4       1797503721        
+  Car         6           MG-ZS                   70         AVAILABLE    0       0                 
+  LuxuryCar   7           Tesla-Model-X           100        CHARGING     1       1797763267        

@@ -1,0 +1,8 @@
+# Flags: 1 = yes, 0 = no. Vehicle ID 0 = no ride. Times are Unix seconds; 0 = unset.
+# Rider_ID  Name              PIN   Bank_ID   Wallet_Rs    Frozen  Blacklisted  Premium  Vehicle_ID  Ride_start  Failed_PIN_tries  Debt_since  Complaint_filed  
+  2000      Bilal             1111  1000      8922         0       0            0        3           1797503626  0                 0           0                
+  2001      Usman             1234  1001      500          0       0            1        0           0           0                 0           0                
+  2002      Hasan             1234  1002      500          0       0            0        0           0           0                 0           0                
+  2003      Ashan             1234  1003      500          0       0            1        0           0           0                 0           0                
+  2004      Mahnoor           1234  1004      500          0       0            0        0           0           0                 0           0                
+  2005      Huma              1234  1005      500          0       0            0        0           0           0                 0           0                
